@@ -3,7 +3,7 @@ from src.data_cleaner import DataCleaner
 
 
 def make_sample():
-    """A tiny hand-made dataset where we know the right answer."""
+    """A dataset where we know the right answer."""
     return pd.DataFrame({
         "Store": [1, 1, 1, 2],
         "DayOfWeek": [1, 2, 3, 1],
